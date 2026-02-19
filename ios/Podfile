@@ -25,7 +25,7 @@ target 'ExampleSwifftRN' do
   use_react_native!(
     :path => config[:reactNativePath],
     # An absolute path to your application root.
-    :app_path => "/Users/sonal/Documents/clevertap-repos/ct-react/ExampleSwifftRN",
+    :app_path => File.expand_path("..", __dir__),
     :hermes_enabled => true,
     :fabric_enabled => true
   )

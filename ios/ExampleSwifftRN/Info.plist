@@ -48,10 +48,10 @@
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<false/>
 	<key>CleverTapAccountID</key>
-	<string>449-RW6-794Z</string>
+	<string>TestAccountID</string>
 	<key>CleverTapToken</key>
-	<string>602-c44</string>
+	<string>TestAccountToken</string>
 	<key>CleverTapRegion</key>
-	<string>eu1</string>
+	<string>TestAccountRegion</string>
 </dict>
 </plist>
